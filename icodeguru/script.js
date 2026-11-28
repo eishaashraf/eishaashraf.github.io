@@ -166,7 +166,7 @@ onSnapshot(contentRef, snapshot => {
     // even when an older version is already stored in Firestore.
     const savedAssignments = Array.isArray(saved.assignments) ? saved.assignments : [];
     data.assignments = defaults.assignments.map((item, i) => {
-      if (i < 4) return {...(savedAssignments[i] || {}), ...item};
+      if (i < 5) return {...(savedAssignments[i] || {}), ...item};
       return {...item, ...(savedAssignments[i] || {})};
     });
   } else {
