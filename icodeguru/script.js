@@ -50,6 +50,7 @@ const defaults = {
       instructions: "https://docs.google.com/document/d/1TepQ4E6yGpLWGk0rfdLaxAi8oMbazKrRRSV9AD8xgUI/edit?usp=sharing",
       submission: "https://forms.gle/f67Gn1tcJS9zn2tg8"
     },
+    {
       title: "Week 6 Assignment",
       details: "Add assignment details here using Admin access.",
       instructions: "",
